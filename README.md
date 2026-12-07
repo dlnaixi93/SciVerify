@@ -1,0 +1,4 @@
+# SciVerify V3
+Research prototype for scientific reasoning evaluation on synthetic linearized 1-D cerebral hemodynamics. V3 presents faulty arithmetic source functions and harmonic pressure/flow fields without listing fault labels in the task. Candidate repairs are interpreted using a restricted arithmetic AST, not executed as arbitrary Python. Component checks compare against reference formulas on several inputs; the V2 solver also provides field residual checks. This is not yet end-to-end repaired PDE execution, an independent clinical solver, or a measured frontier-model benchmark. Public source contains fault templates, so use fresh held-out tasks for meaningful evaluation. No API calls or expert calibration performed.
+
+Run `pip install -r requirements.txt` and `python repair.py`. V2 regression: `python benchmark.py`. Synthetic data only. No patient data or credentials.
